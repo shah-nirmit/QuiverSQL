@@ -5,7 +5,7 @@ edition = "2021"
 
 [dependencies]
 qsql-core = { path = "../qsql-core" }
-datafusion = "53.1.0"
+datafusion = "54.0.0"
 datafusion-federation = { version = "0.5.3", features = ["sql"] }
 datafusion-table-providers = { version = "0.11.0", features = ["sqlite-federation", "sqlite-bundled", "postgres-federation", "mysql-federation"] }
 futures = "0.3"
